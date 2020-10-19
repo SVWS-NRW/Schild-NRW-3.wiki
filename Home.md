@@ -5,7 +5,9 @@ Welcome to the Schild3-BetaTest wiki!
 ## Systemvoraussetzungen
 
 Windows 10 64bit
+
 Auflösung FullHD 1920x1080
+
 min. 500 MB Festplatten-Speicher
 
 ## Installationshinweise
