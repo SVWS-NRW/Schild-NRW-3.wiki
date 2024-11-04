@@ -18,12 +18,16 @@ min. 500 MB Festplatten-Speicher
 Notieren Sie nach Möglichkeit ein Bug pro Issue.
 
 **Regel 2**<br/>
-Sofern eine Fehlermeldung von SchILD-NRW ausgegeben wird, sollte das Fehlerprotokoll hinzugefügt werden.
-Aktivieren Sie dazu die Auswahl "Copy to clipboard":
+Sofern eine Fehlermeldung von SchILD-NRW3 ausgegeben wird, sollte das Fehlerprotokoll hinzugefügt werden.
+Aktivieren Sie dazu die Auswahl "Copy to Clipboard":
 
-Nach Klick auf "OK" wird das Fehlerprotokoll im Ordner Documents gespeichert. Sollte dies nicht der Fall sein kann nach Auswahl "Copy to Clipboard" die Tastenkombination "Strg + C" gedrückt werden um die Fehlermeldung zu kopieren. Der kopierte Text sollte dann in eine separate .txt Datei eingefügt werden.
 
-Die Datei kann nun mit der linken Maustaste in das Issuetextfeld gezogen werden.
+![Copy to Clipboard](https://github.com/SVWS-NRW/Schild3-BetaTest/blob/master/graphics/clipboard.png)
+
+
+Nach Klick auf "OK" wird das Fehlerprotokoll im Ordner Documents gespeichert. Sollte dies nicht der Fall sein, kann nach Auswahl "Copy to Clipboard" die Tastenkombination "Strg + C" gedrückt werden, um die Fehlermeldung zu kopieren. Der kopierte Text sollte dann in eine separate Datei "dateiname.txt" eingefügt werden.
+
+Die Datei kann nun mit der linken Maustaste in das Issue-Textfeld gezogen werden.
 
 
 
