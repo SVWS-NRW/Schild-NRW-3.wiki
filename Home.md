@@ -14,5 +14,16 @@ min. 500 MB Festplatten-Speicher
 
 
 ## Hinweise zu Meldungen
+**Regel 1**<br/>
+Notieren Sie nach Möglichkeit ein Bug pro Issue.
+
+**Regel 2**<br/>
+Sofern eine Fehlermeldung von SchILD-NRW ausgegeben wird, sollte das Fehlerprotokoll hinzugefügt werden.
+Aktivieren Sie dazu die Auswahl "Copy to clipboard":
+
+Nach Klick auf "OK" wird das Fehlerprotokoll im Ordner Documents gespeichert. Sollte dies nicht der Fall sein kann nach Auswahl "Copy to Clipboard" die Tastenkombination "Strg + C" gedrückt werden um die Fehlermeldung zu kopieren. Der kopierte Text sollte dann in eine separate .txt Datei eingefügt werden.
+
+Die Datei kann nun mit der linken Maustaste in das Issuetextfeld gezogen werden.
+
 
 
