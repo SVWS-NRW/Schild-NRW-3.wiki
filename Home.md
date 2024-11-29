@@ -15,10 +15,10 @@ min. 500 MB Festplatten-Speicher
 
 ## Hinweise zu Meldungen
 **Regel 1**<br/>
-Notieren Sie nach Möglichkeit ein Bug pro Issue.
+Erstellen Sie nach Möglichkeit für jeden Bug ein separates Issue.
 
 **Regel 2**<br/>
-Sofern eine Fehlermeldung von SchILD-NRW3 ausgegeben wird, sollte das Fehlerprotokoll hinzugefügt werden.
+Sofern eine Fehlermeldung von SchILD-NRW3 ausgegeben wird, sollte das Fehlerprotokoll als Datei hinzugefügt werden.
 Aktivieren Sie dazu die Auswahl "Copy to Clipboard":
 
 
@@ -29,5 +29,9 @@ Nach Klick auf "OK" wird das Fehlerprotokoll im Ordner Documents gespeichert. So
 
 Die Datei kann nun mit der linken Maustaste in das Issue-Textfeld gezogen werden.
 
-
+**Regel 3**<br/>
+Issues sollten lediglich für Bugs genutzt werden. Bei Fragen zur Bedienung oder zur Installation findet man in der Anleitung oder im Forum schnell Hilfe:
+* [Anleitung SchILD-NRW3](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=SchILD-NRW)
+* [Forum](https://schulverwaltungsinfos.nrw.de/svws/forum/viewforum.php?f=87)
+* [Dokumentation SVWS-Server](https://doku.svws-nrw.de/)
 
