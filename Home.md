@@ -2,6 +2,14 @@ Welcome to the Schild3-BetaTest wiki!
 
 [[https://user-images.githubusercontent.com/34127980/96366665-4b630f00-1149-11eb-87e0-e4ed45aec95b.jpg|alt=Schild3-Logo]]
 
+## Inhaltsverzeichnis
+
+- [Systemvoraussetzungen](#Systemvoraussetzungen)
+- [Hinweise zu Meldungen](#Hinweise-zu-Meldungen)
+- [Umgang mit Label](#Umgang-mit-Label)
+- [Informationen zu Releases und Bugfixes](#Informationen-zu-Releases-und-Bugfixes)
+
+
 ## Systemvoraussetzungen
 
 Windows 10 64bit
@@ -9,8 +17,6 @@ Windows 10 64bit
 Auflösung FullHD 1920x1080
 
 min. 500 MB Festplatten-Speicher
-
-## Installationshinweise
 
 
 ## Hinweise zu Meldungen
@@ -35,3 +41,11 @@ Issues sollten lediglich für Bugs genutzt werden. Bei Fragen zur Bedienung oder
 * [Forum](https://schulverwaltungsinfos.nrw.de/svws/forum/viewforum.php?f=87)
 * [Dokumentation SVWS-Server](https://doku.svws-nrw.de/)
 
+## Umgang mit Label
++ **Graue Label Reiter:xxx**    
+ Diese Label geben an, an welcher Stelle im Programm ein Bug auftritt. Ein Bug im aktuellen Halbjahr eines Schülers erhält beispielsweise das Label Reiter:Schueler 
++ **Cherry-pick**     
+ Ein Issue, welches mit dem Label Cherry-pick markiert ist, kann in einen Bugfix aufgenommen werden, sofern ein Bugfix zur Verfügung gestellt werden muss. Nur ausreichend getestete Issues erhalten dieses Label. Das Label bleibt erhalten, wenn ein Issue geschlossen wird.    
+Über den Milestone "Release 3.x.x" und das Label Cherry-pick (geschlossene Issues) kann vor einem Bugfix festgehalten werden, welche Bugs, die in der Dev-Version bereits korrigiert wurden, in den Bugfix commitet werden. 
+
+## Informationen zu Releases und Bugfixes
