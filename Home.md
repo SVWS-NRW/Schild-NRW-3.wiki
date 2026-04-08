@@ -45,7 +45,13 @@ Issues sollten lediglich für Bugs genutzt werden. Bei Fragen zur Bedienung oder
 + **Graue Label Reiter:xxx**    
  Diese Label geben an, an welcher Stelle im Programm ein Bug auftritt. Ein Bug im aktuellen Halbjahr eines Schülers erhält beispielsweise das Label Reiter:Schueler 
 + **Cherry-pick**     
- Ein Issue, welches mit dem Label Cherry-pick markiert ist, kann in einen Bugfix aufgenommen werden, sofern ein Bugfix zur Verfügung gestellt werden muss. Nur ausreichend getestete Issues erhalten dieses Label. Das Label bleibt erhalten, wenn ein Issue geschlossen wird.    
+ Ein Issue, welches mit dem Label Cherry-pick markiert ist, kann im Bugfix aufgenommen werden, sofern ein Bugfix zur Verfügung gestellt werden muss. Nur ausreichend getestete Issues erhalten dieses Label. Das Label bleibt erhalten, wenn ein Issue geschlossen wird.    
 Über den Milestone "Release 3.x.x" und das Label Cherry-pick (geschlossene Issues) kann vor einem Bugfix festgehalten werden, welche Bugs, die in der Dev-Version bereits korrigiert wurden, in den Bugfix commitet werden. 
++ **server 1.x.x**    
+Dieses Issue muss für die SVWS-Release-Version 1.x.x korrigiert werden, damit die kommenden Release-Versionen (Schild und SVWS) zusammen lauffähig sind. Beim Testen ist auf die korrekte SVWS-Server-Version zu achten.
++ **SVWS-versionsabhängig**    
+Beim Testen/Korrigieren muss die SVWS-Version beachtet werden. Dieses Label kann verwendet werden, wenn noch nicht feststeht, für welche SVWS-Version die Korrektur vorgesehen ist.
++ **Release 3.4 April 2026**    
+Zum Hervorheben, dass ein Issue für das kommende Release korrigiert werden soll. Die eigentliche Terminierung, für welches Release ein Issue vorgesehen ist, wird über den Milestone festgelegt.  
 
 ## Informationen zu Releases und Bugfixes
