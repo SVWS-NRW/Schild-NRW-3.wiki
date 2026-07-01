@@ -7,6 +7,7 @@ Welcome to the Schild3-BetaTest wiki!
 - [Systemvoraussetzungen](#Systemvoraussetzungen)
 - [Hinweise zu Meldungen](#Hinweise-zu-Meldungen)
 - [Umgang mit Label](#Umgang-mit-Label)
+- [Workflow mit Milestones](#Workflow-mit-Milestones)
 - [Informationen zu Releases und Bugfixes](#Informationen-zu-Releases-und-Bugfixes)
 
 
@@ -53,5 +54,11 @@ Dieses Issue muss für die SVWS-Release-Version 1.x.x korrigiert werden, damit d
 Beim Testen/Korrigieren muss die SVWS-Version beachtet werden. Dieses Label kann verwendet werden, wenn noch nicht feststeht, für welche SVWS-Version die Korrektur vorgesehen ist.
 + **Release 3.4 April 2026**    
 Zum Hervorheben, dass ein Issue für das kommende Release korrigiert werden soll. Die eigentliche Terminierung, für welches Release ein Issue vorgesehen ist, wird über den Milestone festgelegt.  
+
+## Workflow mit Milestones
++ Pro Schuljahr sind vier Releases geplant (ca. Juli, Oktober, Januar, April)
++ Für jedes Release existiert ein Milestone
++ Alle korrigierten Issues sind einem Milestone zugeordnet. Das hat den Vorteil, dass nachvollzogen werden kann, welche Bugs in welcher Version korrigiert sind
++ Wird ein Issue korrigiert, welches keinem Milestone zugeordnet ist, so wird der Milestone auf das kommende Release gesetzt
 
 ## Informationen zu Releases und Bugfixes
